@@ -1,0 +1,127 @@
+h2 {
+    text-align: center;
+    font-weight: bold;
+}
+
+h4{
+    text-align: center;
+    font-weight: bold;
+}
+
+div {
+    font-weight: bold;
+    text-align: center;
+}
+
+#red {
+    background-color: rgb(255, 0, 0);
+}
+
+#yellow {
+    background-color: rgb(255, 255, 0);
+}
+
+#blue {
+    background-color: rgb(0, 0, 255);
+}
+
+#orange {
+    background-color: rgb(255, 166, 0);
+}
+
+#green {
+    background-color: green;
+}
+
+#purple {
+    background-color: #9900ff;
+}
+
+#r-orange {
+    background-color: #ff4500;
+}
+
+#y-orange {
+    background-color: #ffd500;
+}
+
+#lime {
+    background-color: #adff2f;
+}
+
+#b-green {
+    background-color: #37FFC6;
+}
+
+#b-purple {
+    background-color: #6700ff;
+}
+
+#r-purple {
+    background-color: #c71685;
+}
+
+/* Analogous */
+#blu {
+    background-color: #3863C7;
+}
+
+#bp {
+    background-color: #5538C7;
+}
+
+#violet {
+    background-color: #9C38C7;
+}
+
+/* Triadic */
+#bloo {
+    background-color: #E0FFFD;
+}
+
+#pink {
+    background-color: #FDE0FF;
+}
+
+#cream {
+    background-color: #FFFDE0;
+}
+
+/* Tetradic */
+#vi {
+    background-color: #CD42FF;
+}
+
+#lorange {
+    background-color: #FF6E42;
+}
+
+#grime {
+    background-color: #74FF42;
+}
+
+#gru {
+    background-color: #42D3FF;
+}
+
+/* 5 palette1 */
+#l-olive {
+    background-color: #606C38;
+}
+
+#olive {
+    background-color: #283618;
+    color: white;
+}
+
+#garden {
+    background-color: #FEFAE0;
+}
+
+#burt {
+    background-color: #DDA15E;
+}
+
+#burnt {
+    background: #BC6C25;
+}
