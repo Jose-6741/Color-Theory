@@ -125,3 +125,108 @@ div {
 #burnt {
     background: #BC6C25;
 }
+
+/* 5 palette2 */
+#navy {
+    background-color: #22223B;
+    color: white;
+}
+
+#dark-p {
+    background-color: #4A4E69;
+}
+
+#lav {
+    background-color: #9A8C98;
+}
+
+#beige {
+    background-color: #C9ADA7;
+}
+
+#white-ish {
+    background-color: #F2E9E4;
+}
+
+/* 10 palette1 */
+#black {
+    background-color: #001219;
+    color: white;
+}
+
+#cyan {
+    background-color: #005F73;
+}
+
+#turq {
+    background-color: #0A9396;
+}
+
+#sea {
+    background-color: #94D2BD;
+}
+
+#l-yellow {
+    background-color: #E9D8A6;
+}
+
+#o {
+    background-color: #EE9B00;
+}
+
+#d-o {
+    background-color: #CA6702;
+}
+
+#or {
+    background-color: #BB3E03;
+}
+
+#r {
+    background-color: #AE2012;
+}
+
+#d-r {
+    background-color: #9B2226;
+}
+
+/* 10 palette2 */
+#yel {
+    background-color: #FFE169;
+}
+
+#mar {
+    background-color: #FAD643;
+}
+
+#g {
+    background-color: #EDC531;
+}
+
+#fred {
+    background-color: #DBB42C;
+}
+
+#lil {
+    background-color: #C9A227;
+}
+
+#gold {
+    background-color: #B69121;
+}
+
+#chi {
+    background-color: #A47A1B;
+}
+
+#bru {
+    background-color: #926C15;
+}
+
+#d-g {
+    background-color: #805B10;
+}
+
+#dark-g {
+    background-color: #76520E;
+}
